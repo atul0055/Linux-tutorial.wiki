@@ -45,8 +45,8 @@ Seven-Run levels are as follows:
 •    Run level 4: System is in User-definable mode.  
 •    Run level 5: System is in multiple users’ mode with GUI (graphical user interface). This one is the standard run level.
 •    Run level 6: It is used restart/reboot the system.
- Features of Linux Operating System
-The essential feature of the Linux Operating System is given below:  
+ ## Features of Linux Operating System
+The essential [feature of the Linux Operating System](https://www.javatpoint.com/linux-features) is given below:  
 •    Portable − It means software can works on various types of hardware in the same way. Linux kernel and Linux application programs support their installation on any hardware platform.
 •    Open Source − Linux source code is available freely, and it’s open source and community development project. Multiple teams work in the conspiracy to increase the ability of the Linux operating system.  
 •    Multi-User − Linux is a multiuser operating system means various users can access system resources at the same time as memory, ram, application programs.
