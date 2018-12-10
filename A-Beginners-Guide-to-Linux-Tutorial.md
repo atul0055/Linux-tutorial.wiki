@@ -18,18 +18,6 @@ This operating system is by the people, for the people. These are the reasons a 
 Linux is an open source and community-developed operating system for a computer, Linux servers. [Linux derived from Unix OS](https://www.javatpoint.com/unix-vs-linux), which germinated as an idea in the mind of young age student bright “Linus Torvalds”, when he was a computer science student. He used the Unix OS, and he thought it needed some improvements.
 But Unix designers rejected Torvalds suggestions, then “Torvalds” thought of launching an Operating System which will receptive to changes and modifications suggested by its users.   The first release of its source code in 1991, with the Linux kernel, and after some time released Linux 0.01, included a binary of GNU’s Bash shell.
 
-### Why use Linux?
-This question is mostly ask by people. To answer this question is which operating system you are currently using work fine. Are you continually battling viruses, malware, slowdowns, crashes, costly repairs, and license fees? 
-If you struggle with the above, and you want to free from these problems, then Linux might be a perfect platform for you. Linux has grown into one of the most reliable computer ecosystems on this planet. Combine all reliability with zero cost of entry, and you have perfect solutions for a desktop platform. 
-
-Linux is a distributed under an open source license, and it follows the following vital doctrine:
-•    The liberty to run the program for any purpose.
-•    Freedom to study that how the program works and change it to make it do according to your need.
-•    The freedom to redistribute copies to anybody.
-•   You can Distribute copies of your modified version to anybody.
-
-This operating system is by the people, for the people. These are the reasons a large percentage of people use Linux and its freedom of choice
-
 ## Components of Linux System
 Linux Operating System has mainly these components:
 *** Kernal**
