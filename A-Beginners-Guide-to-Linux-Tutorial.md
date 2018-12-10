@@ -45,7 +45,7 @@ Seven-Run levels are as follows:
 The essential [feature of the Linux Operating System](https://www.javatpoint.com/linux-features) is given below:
   
 * **Portable** − It means software can works on various types of hardware in the same way. Linux kernel and Linux application programs support their installation on any hardware platform.
-*** Open Source** − Linux source code is available freely, and it’s open source and community development project. Multiple teams work in the conspiracy to increase the ability of the Linux operating system.  
+* ** Open Source** − Linux source code is available freely, and it’s open source and community development project. Multiple teams work in the conspiracy to increase the ability of the Linux operating system.  
 * **Multi-User** − Linux is a multiuser operating system means various users can access system resources at the same time as memory, ram, application programs.
 * **Multiprogramming** − Linux is a multiprogramming operating system at the same time means multiple applications can run at same time.
 * **Hierarchical File System** − Linux provides a standard file hierarchy/structure in which files are arranged. Like as for system file /sys, for user /usr, etc.
