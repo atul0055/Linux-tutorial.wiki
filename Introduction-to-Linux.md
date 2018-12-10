@@ -1,5 +1,5 @@
 **********# Introduction of Linux Operating System**********
- and community-developed operating system for a computer, Linux servers. Linux derived from Unix OS, which germinated as an idea in the mind of young age student bright “Linus Torvalds” when he was a student of computer science. He used the Unix OS, and he thought it needed some improvements.
+Linux is an [open source](https://www.javatpoint.com/what-is-linux) and community-developed operating system for a computer, Linux servers. Linux derived from Unix OS, which germinated as an idea in the mind of young age student bright “Linus Torvalds” when he was a student of computer science. He used the Unix OS, and he thought it needed some improvements.
 But when Unix designers rejected Torvalds suggestions, then Torvalds thought of launching an Operating System which will receptive to changes and modifications suggested by its users.   The first release of its source code in 1991, with the Linux kernel, and after some time released Linux 0.01, included a binary of GNU’s Bash shell.
 Why use Linux?
 This question is mostly ask by people. To answer this question is which operating system you are currently using work fine. Are you continually battling viruses, malware, slowdowns, crashes, costly repairs, and license fees? 
