@@ -20,26 +20,26 @@ But Unix designers rejected Torvalds suggestions, then “Torvalds” thought of
 
 ## Components of Linux System
 Linux Operating System has mainly these components:
-*** Kernal**
+* **Kernal**
 The kernel is the heart of Linux. The kernel is the core part and manages the CPU, memory and peripheral devices. It is liable for all prime activities of this OS. It is consists of different modules, and it interacts directly with the underlying hardware. The kernel provides the necessary abstraction to hide low-level hardware details to system or application programs.
 
-*** System Library **
+* **System Library**
 The system libraries are a special function which application programs or system utilities approach Kernel’s features. These libraries appliance most of the functionalities of the OS and don’t require kernel module’s code access rights. 
 
-*** System Utility**
+* **System Utility**
 System Utility programs are responsible for doing specialized, individual level tasks.
 
 ## The run level in Linux Operating System
 A run level is the mode of the operating system in Linux. In Linux  "seven" Run levels which are represented by a single digit integer number. It is one of the major part important Terms in Linux. The Linux kernel supports and differentiates all levels. 
 
 Seven-Run levels are as follows:
-•    Run level 0: It means System in the halt state, it means to shut down.
-•    Run level 1: It means the system is in "single user" mode.  
-•    Run level 2: It means the system is in multiple users, but no network file system (NFS) is there. Which also rarely used.
-•    Run level 3: System is for multiple users, Command line mode. It is a default run level in Linux system.
-•    Run level 4: System is in User-definable mode.  
-•    Run level 5: System is in multiple users’ mode with GUI (graphical user interface). This one is the standard run level.
-•    Run level 6: It is used restart/reboot the system.
+* **Run level 0:** It means System in the halt state, it means to shut down.
+* **Run level 1:** It means the system is in "single user" mode.  
+* **Run level 2:** It means the system is in multiple users, but no network file system (NFS) is there. Which also rarely used.
+* **Run level 3:** System is for multiple users, Command line mode. It is a default run level in Linux system.
+* **Run level 4:** System is in User-definable mode.  
+* **Run level 5:** System is in multiple users’ mode with GUI (graphical user interface). This one is the standard run level.
+* **Run level 6:** It is used restart/reboot the system.
 
  ## Features of Linux Operating System
 The essential [feature of the Linux Operating System](https://www.javatpoint.com/linux-features) is given below:
